@@ -1,0 +1,39 @@
+name: Daily Stickman Script Generator
+
+on:
+  schedule:
+    - cron: '0 22 * * *' # 05:00 น. เวลาไทย (UTC+7)
+  workflow_dispatch: # อนุญาตให้กดรันเองได้จากหน้า Actions
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Run Stickman Bot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python stickman_bot.py
+
+      - name: Commit and push generated scripts
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-generate Stickman episode"
+          git push
