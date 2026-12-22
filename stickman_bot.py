@@ -67,13 +67,14 @@ def generate_stickman_episode(theme: str = "ดราม่าสังคม/�
           "camera_angle": "มุมกล้อง (เช่น Medium Shot, Close-up, Wide Shot)",
           "action": "คำอธิบายท่าทางและแอ็กชันในฉาก (ภาษาไทย)",
           "dialogue": "บทพูด/บทพากย์ภาษาไทย (~10 วินาที กระชับ อินง่าย)",
-          "ai_image_prompt": "English prompt for 9:16 image/video AI. Must include style prefix 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', exact character clothing/hair colors matching characters list, camera angle, action, safe setting, ending with '--ar 9:16'"
+          "ai_image_prompt": "English prompt for 9:16 still image AI. Must include style prefix 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', exact character clothing/hair colors matching characters list, camera angle, action, safe setting, ending with '--ar 9:16'",
+          "meta_ai_video_prompt": "English Image-to-Video prompt for Meta AI. Must start with 'Keep the exact same 2D stickman character design, smooth round white head, and [exact outfit/colors] from the reference image. Animate smooth 2D cartoon motion:' followed by 1-2 simple gestures, then 'The character's simple black line mouth opens and closes naturally as if speaking with a [emotion] expression.' End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
         }}
       ]
     }}
     """
 
-    print("กำลังออกแบบตัวละคร เขียนบท และสร้าง Prompt ครบ 12 ซีน...")
+    print("กำลังออกแบบตัวละคร เขียนบท และสร้าง Prompt ภาพนิ่ง + วิดีโอ Meta AI ครบ 12 ซีน...")
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
         contents=prompt,
@@ -112,13 +113,14 @@ def generate_stickman_episode(theme: str = "ดราม่าสังคม/�
             f.write(f"- **ลักษณะ/เสื้อผ้า:** {c['outfit_and_look']}\n")
             f.write(f"- **Character Sheet Prompt:** `{c['character_sheet_prompt']}`\n\n")
 
-        f.write("## 2. บทพูด ฉาก และ Prompt 9:16 (12 ซีน / ~2 นาที)\n\n")
+        f.write("## 2. บทพูด ฉาก และ Prompt ภาพนิ่ง + วิดีโอ Meta AI (12 ซีน / ~2 นาที)\n\n")
         for s in data["scenes"]:
             f.write(f"### ซีนที่ {s['scene_number']} ({s['duration_sec']} วินาที)\n")
             f.write(f"- **มุมกล้อง:** {s['camera_angle']}\n")
             f.write(f"- **แอ็กชัน:** {s['action']}\n")
             f.write(f"- **บทพูด/พากย์:** {s['dialogue']}\n")
-            f.write(f"- **AI Image/Video Prompt (9:16):** `{s['ai_image_prompt']}`\n\n")
+            f.write(f"- **1. Prompt สร้างภาพนิ่ง (9:16):** `{s['ai_image_prompt']}`\n")
+            f.write(f"- **2. Prompt สั่ง Meta AI เคลื่อนไหว (ล็อกหน้า + ขยับปาก):** `{s['meta_ai_video_prompt']}`\n\n")
 
     print(f"เสร็จเรียบร้อย!\n- ไฟล์สำหรับอ่าน/ก๊อปปี้ Prompt: {md_path}\n- ไฟล์ JSON สำหรับส่งต่อบอท TTS/ตัดต่อ: {json_path}")
 
