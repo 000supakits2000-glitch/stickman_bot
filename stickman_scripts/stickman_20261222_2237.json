@@ -1,0 +1,125 @@
+{
+  "title": "กาแฟแก้วนั้น... ที่ไม่มีวันจืดจาง",
+  "moral": "ความดีที่ทำด้วยใจ ไม่หวังผลตอบแทน สักวันจะย้อนกลับมาโอบกอดเราในวันที่มืดมนที่สุด",
+  "characters": [
+    {
+      "name": "กรณ์",
+      "role": "พนักงานออฟฟิศผู้มีน้ำใจ",
+      "personality": "ขยัน อดทน จิตใจดี ไม่ชอบมีเรื่องกับใคร และมักจะช่วยเหลือคนอื่นเสมอ",
+      "outfit_and_look": "เสื้อเชิ้ตแขนยาวสีฟ้าพับแขน กางเกงสแล็คสีดำ ผมสีดำสนิท สะพายกระเป๋าเป้สีเทา",
+      "character_sheet_prompt": "clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, wearing long-sleeve light blue shirt, black slacks, black hair, carrying grey backpack, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors, no shading --ar 16:9"
+    },
+    {
+      "name": "วิชัย",
+      "role": "เพื่อนร่วมงานเห็นแก่ตัว",
+      "personality": "ชอบเอาหน้า มักง่าย เอาเปรียบคนอื่น และดูถูกคนที่ด้อยกว่า",
+      "outfit_and_look": "เสื้อเชิ้ตสีขาวพับแขนสั้น เนคไทสีแดงเลือดหมู กางเกงสแล็คสีเทาเข้ม ผมสีน้ำตาลเซ็ตตั้ง",
+      "character_sheet_prompt": "clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, wearing white short-sleeve shirt, dark red tie, dark grey slacks, spiky brown hair, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors, no shading --ar 16:9"
+    },
+    {
+      "name": "ผู้บริหารธนา",
+      "role": "ผู้บริหารใจดี",
+      "personality": "ตาแหลมคม ยุติธรรม ให้ความสำคัญกับความซื่อสัตย์และน้ำใจในที่ทำงาน",
+      "outfit_and_look": "สูทสีน้ำเงินเข้มสวมทับเสื้อเชิ้ตสีฟ้าอ่อน ใส่แว่นตากรอบสี่เหลี่ยม ผมสีเทาแซมดำ",
+      "character_sheet_prompt": "clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, wearing dark blue suit over light blue shirt, square glasses, grey-black hair, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors, no shading --ar 16:9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "กรณ์กำลังตั้งใจนั่งทำงานหน้าจอคอมพิวเตอร์ในออฟฟิศ บนโต๊ะมีแก้วกาแฟร้อนวางอยู่ ข้างๆ กัน วิชัยเดินเข้ามามองจอด้วยสายตาเจ้าเล่ห์",
+      "dialogue": "กรณ์: 'เฮ้อ ใกล้เดดไลน์โครงการใหญ่แล้ว ต้องรีบเคลียร์ข้อมูลให้เสร็จทันส่งพรุ่งนี้'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, office interior background, stickman Korn wearing long-sleeve light blue shirt and black slacks typing at a computer desk, another stickman Vichai watching him, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 2,
+      "duration_sec": 10,
+      "camera_angle": "Close-up",
+      "action": "วิชัยหยิบแฟลชไดรฟ์ของตัวเองเสียบเข้ากับคอมพิวเตอร์ของกรณ์ ยิ้มด้วยความเจ้าเล่ห์เพื่อเตรียมขโมยผลงาน",
+      "dialogue": "วิชัย (คิดในใจ): 'งานนี้ดีมาก... ขอเอาไปส่งให้หัวหน้าอ้างว่าเป็นผลงานฉันคนเดียวละกัน แกเหนื่อยฟรีแน่กรณ์'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, office desk background, stickman Vichai wearing white shirt and dark red tie inserting USB drive into office computer, Close-up, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 3,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "กรณ์ลุกขึ้นไปหยิบเอกสารที่เครื่องพิมพ์ ปล่อยให้โต๊ะว่างลง วิชัยฉวยโอกาสก๊อปปี้ไฟล์งานทั้งหมดลงแฟลชไดรฟ์ทันที",
+      "dialogue": "กรณ์: 'เดี๋ยวไปหยิบเอกสารสเปรดชีตที่ปริ้นท์เตอร์แป๊บเดียว น่าจะทันเวลาพอดี'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, office background, stickman Korn walking away to a printer, stickman Vichai hastily copying files on the computer, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 4,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "วันต่อมาในห้องประชุมใหญ่ วิชัยรีบนำเสนอผลงานชิ้นนั้นต่อหน้าผู้บริหารธนา โดยทำท่าทางมั่นใจเต็มที่",
+      "dialogue": "วิชัย: 'นี่คือโปรเจกต์ที่ผมทุ่มเทคิดค้นและทำคนเดียวทั้งหมดครับท่าน รับรองว่าปังแน่นอน'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, conference room background, stickman Vichai in white shirt presenting a chart to executive stickman Thana wearing dark blue suit and square glasses, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 5,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "กรณ์นั่งอยู่ที่มุมห้องประชุมด้วยสีหน้าตกใจและเสียใจมาก เมื่อเห็นวิชัยเอาผลงานเหนื่อยยากของตนไปพูดเป็นของตัวเอง",
+      "dialogue": "กรณ์ (คิดในใจ): 'ทำไมวิชัยทำแบบนี้... นั่นมันไฟล์งานหยาดเหงื่อของฉันทั้งคืนเลยนะ'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, conference room corner background, stickman Korn looking shocked and sad at his desk, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 6,
+      "duration_sec": 10,
+      "camera_angle": "Close-up",
+      "action": "ผู้บริหารธนาถือแท็บเล็ตและจ้องมองหน้าจอด้วยแววตานิ่งสนิท ไม่ได้แสดงอาการตื่นเต้นตามที่วิชัยคาดหวัง",
+      "dialogue": "ผู้บริหารธนา: 'อืม... งานชิ้นนี้ดูคุ้นๆ เหมือนโครงสร้างข้อมูลที่ฉันเคยเห็นในระบบส่วนกลางเมื่อสัปดาห์ก่อนนะ'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, office conference room background, stickman Thana wearing square glasses looking seriously at a tablet, Close-up, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 7,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "ผู้บริหารธนาเปิดระบบประวัติการแก้ไขไฟล์ (Version History) บนโปรเจกเตอร์โชว์ให้ทุกคนในห้องเห็นชื่อผู้สร้างไฟล์ตัวจริง",
+      "dialogue": "ผู้บริหารธนา: 'ดูที่ประวัติไฟล์สิครับ... ผู้สร้างและแก้ไขต้นฉบับจริงๆ คือคุณกรณ์ ไม่ใช่วิชัย'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, conference room background with projection screen showing file metadata, stickman Thana pointing at the screen, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 8,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "วิชัยหน้าซีดเหงื่อตก ทำตัวไม่ถูกเมื่อความลับและพฤติกรรมการลอกเลียนแบบถูกเปิดเผยกลางที่ประชุม",
+      "dialogue": "วิชัย: 'เอ่อ... คือว่า... มันอาจจะเป็นความบังเอิญที่บังเอิญตรงกันก็ได้ครับท่าน!'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, conference room background, stickman Vichai sweating and panicking, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 9,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "ผู้บริหารธนาส่ายหัวด้วยความผิดหวัง พร้อมสั่งลงโทษวิชัยตามกฎบริษัท และหันมามองกรณ์ด้วยรอยยิ้มชื่นชม",
+      "dialogue": "ผู้บริหารธนา: 'บริษัทเราไม่ต้อนรับคนขโมยผลงานคนอื่น วิชัยคุณเก็บของออกไปซะ ส่วนกรณ์... อยู่คุยกันก่อน'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, conference room background, stickman Thana looking sternly at Vichai while giving a warm nod to stickman Korn, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 10,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "วิชัยเดินคอตกหิ้วกล่องลังใส่ของส่วนตัวออกจากออฟฟิศไปอย่างน่าสมเพช ไม่มีใครเหลียวแลหรือสนใจ",
+      "dialogue": "วิชัย (บ่นพึมพำ): 'โธ่เว้ย! ซวยจริงๆ ทำไมความแตกเร็วจังวะเนี่ย'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, office hallway background, stickman Vichai carrying a cardboard box walking away looking defeated, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 11,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "ผู้บริหารธนามอบช่อดอกไม้และจดหมายแต่งตั้งให้กรณ์เลื่อนตำแหน่งขึ้นเป็นหัวหน้าทีม แทนที่ตำแหน่งเดิม",
+      "dialogue": "ผู้บริหารธนา: 'ความซื่อสัตย์และฝีมือที่แท้จริงของคุณกรณ์สมควรได้รับการยกย่อง ตั้งแต่วันนี้คุณเป็นหัวหน้าทีมแล้ว'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, bright office room background, stickman Thana handing a bouquet and promotion letter to smiling stickman Korn, Medium Shot, safe setting --ar 9:16"
+    },
+    {
+      "scene_number": 12,
+      "duration_sec": 10,
+      "camera_angle": "Wide Shot",
+      "action": "เพื่อนร่วมงานทุกคนในออฟฟิศยืนปรบมือแสดงความยินดีกับกรณ์อย่างอบอุ่น บรรยากาศเต็มไปด้วยรอยยิ้มและความสุข",
+      "dialogue": "กรณ์: 'ขอบคุณทุกคนมากครับ ผมจะตั้งใจทำงานเพื่อทีมเราให้ดีที่สุดครับ!'",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, joyful office background with happy stickman coworkers clapping for stickman Korn holding flowers, Wide Shot, safe setting --ar 9:16"
+    }
+  ]
+}
