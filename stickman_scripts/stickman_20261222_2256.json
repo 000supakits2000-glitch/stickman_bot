@@ -1,0 +1,137 @@
+{
+  "title": "แฟ้มเอกสารบนโต๊ะทำงาน... กับความจริงที่ซ่อนอยู่",
+  "moral": "การกลั่นแกล้งคนอื่นเพื่อให้ตัวเองดูดี สุดท้ายความจริงจะย้อนกลับมาทำลายตัวเอง จงทำงานด้วยความซื่อสัตย์และน้ำใจ",
+  "characters": [
+    {
+      "name": "ธนากร",
+      "role": "พระเอกหนุ่มสู้ชีวิต",
+      "personality": "ขยัน อดทน จิตใจดี ไม่ชอบมีเรื่องกับใคร แต่มักตกเป็นแพะรับบาป",
+      "outfit_and_look": "สวมเสื้อเชิ้ตแขนยาวสีฟ้าอ่อนพับแขน กางเกงสแล็คสีเทาเข้ม ผูกเนกไทสีน้ำเงินเข้ม ผมสีดำสนิท สะพายกระเป๋าเอกสารสีดำ",
+      "character_sheet_prompt": "clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, light blue long-sleeve shirt with rolled-up sleeves, dark grey slacks, dark blue tie, black hair, black briefcase, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors, no shading --ar 16:9"
+    },
+    {
+      "name": "ชาญชัย",
+      "role": "ตัวร้ายจอมเจ้าเล่ห์",
+      "personality": "เห็นแก่ตัว ชอบเอาผลงานคนอื่นมาเป็นของตัวเอง ขี้ประจบสอพลอ",
+      "outfit_and_look": "สวมเสื้อเชิ้ตสีขาวทับด้วยสูทสีแดงเลือดหมู กางเกงสีดำ ผมสีน้ำตาลเซ็ตตั้ง ใส่แว่นตากรอบสี่เหลี่ยม",
+      "character_sheet_prompt": "clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, white shirt with maroon suit jacket, black pants, brown spiked hair, square eyeglasses, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors, no shading --ar 16:9"
+    },
+    {
+      "name": "คุณนภา",
+      "role": "ผู้จัดการฝ่ายใจดี",
+      "personality": "ยุติธรรม ตาแหลมคม ให้ความเป็นธรรมกับทุกคน มองคนออก",
+      "outfit_and_look": "สวมเสื้อเบลเซอร์สีเขียวมรกต ด้านในเป็นเสื้อคอกลมสีขาว ผมสีเทาสั้นทรงบ็อบเรียบร้อย",
+      "character_sheet_prompt": "clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, emerald green blazer over white top, short grey bob hair, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors, no shading --ar 16:9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_sec": 10,
+      "camera_angle": "Wide Shot",
+      "action": "ธนากรกำลังนั่งก้มหน้าทำงานอย่างตั้งใจหน้ากองเอกสารสูงท่วมโต๊ะ ในออฟฟิศที่ไฟสลัว",
+      "dialogue": "ทุกๆ คืน... ผมต้องนั่งเคลียร์งานจนดึกดื่น โดยไม่มีใครรู้เลยว่าหยาดเหงื่อพวกนี้มันแลกมาด้วยอะไรบ้าง",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue shirt, dark grey slacks, working late at office desk with tall stacks of paper, wide shot, safe setting --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and light blue shirt, dark grey slacks from the reference image. Animate smooth 2D cartoon motion: character's hand moves steadily writing on paper. The character's simple black line mouth opens and closes naturally as if speaking with a tired expression. End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 2,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "ชาญชัยเดินเข้ามาที่โต๊ะของธนากร พร้อมกับยิ้มเยาะในหน้า และวางแฟ้มงานหนาเตอะทับลงไป",
+      "dialogue": "นี่ธนากร! รายงานโปรเจกต์สำคัญพรุ่งนี้เช้า นายช่วยเอาไปสรุปให้เสร็จด้วยนะ ฉันง่วงจะแย่แล้ว",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, white shirt with maroon suit jacket, brown spiked hair, eyeglasses, tossing a thick folder onto light blue shirt stickman's desk, medium shot, safe office setting --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and white shirt with maroon suit jacket, brown spiked hair, eyeglasses from the reference image. Animate smooth 2D cartoon motion: character's arm drops a folder down mockingly. The character's simple black line mouth opens and closes naturally as if speaking with a smug expression. End with subtle camera motion (e.g., 'Subtle slow pan, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 3,
+      "duration_sec": 10,
+      "camera_angle": "Close-up",
+      "action": "ธนากรเงยหน้ามองแฟ้มด้วยแววตาเหนื่อยล้า แต่ก็พยักหน้ารับอย่างจำใจ",
+      "dialogue": "ครับพี่ชาญชัย... เดี๋ยวผมจัดการต่อให้เองครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue shirt, dark blue tie, looking up tiredly at a thick folder, close-up, safe office setting --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and light blue shirt, dark blue tie from the reference image. Animate smooth 2D cartoon motion: character's head nods slowly with a tired sigh. The character's simple black line mouth opens and closes naturally as if speaking with a compliant expression. End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 4,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "ชาญชัยหัวเราะเยาะในลำคอแล้วเดินจากไป ปล่อยให้ธนากรนั่งทำงานคนเดียวจนดึก",
+      "dialogue": "ทำงานแทนฉันไปเดี๋ยวนี้แหละ เจ้าโง่... ผลงานชิ้นนี้ ฉันจะเอาไปรับหน้าชื่นตาบานคนเดียว!",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, white shirt with maroon suit jacket, walking away laughing with a smug posture, medium shot, office corridor --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and white shirt with maroon suit jacket from the reference image. Animate smooth 2D cartoon motion: character walks away swaggering proudly. The character's simple black line mouth opens and closes naturally as if speaking with a mocking expression. End with subtle camera motion (e.g., 'Subtle slow pan, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 5,
+      "duration_sec": 10,
+      "camera_angle": "Wide Shot",
+      "action": "บรรยากาศห้องประชุมใหญ่ในเช้าวันถัดไป ชาญชัยยืนพรีเซนต์งานอย่างมั่นใจโดยมีคุณนภานั่งฟังอยู่",
+      "dialogue": "และนี่คือผลงานวิเคราะห์ทั้งหมดที่ผมทุ่มเททำมาตลอดทั้งสัปดาห์ครับท่านผู้จัดการ!",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, white shirt with maroon suit jacket, pointing at presentation board in meeting room, emerald green blazer manager listening, wide shot --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and white shirt with maroon suit jacket from the reference image. Animate smooth 2D cartoon motion: character gestures grandly toward a whiteboard. The character's simple black line mouth opens and closes naturally as if speaking with a confident expression. End with subtle camera motion (e.g., 'Subtle slow zoom out, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 6,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "คุณนภานั่งกอดอกสีหน้าเรียบเฉย เปิดแฟ้มดูเอกสารในมืออย่างละเอียด ไม่ได้ตื่นเต้นตามคำคุย",
+      "dialogue": "งั้นเหรอคะชาญชัย... ไหนคุณลองอธิบายกราฟหน้านี้ให้ฉันฟังหน่อยสิคะ ว่าที่มาที่ไปมันคืออะไร",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, emerald green blazer over white top, short grey bob hair, looking critically at a document in office meeting, medium shot --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and emerald green blazer over white top from the reference image. Animate smooth 2D cartoon motion: character turns a page in the folder calmly. The character's simple black line mouth opens and closes naturally as if speaking with a serious expression. End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 7,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "ชาญชัยเริ่มเหงื่อตก ตะกุกตะกักตอบไม่ได้เพราะไม่ได้เป็นคนทำข้อมูลเอง",
+      "dialogue": "เอ่อ... คือว่า... มันก็คือ... อ๋อ! มันเป็นข้อมูลภาพรวมที่... เอ่อ...",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, white shirt with maroon suit jacket, sweating nervously with shaking hands in meeting, medium shot --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and white shirt with maroon suit jacket from the reference image. Animate smooth 2D cartoon motion: character's hands tremble nervously while holding a pen. The character's simple black line mouth opens and closes naturally as if speaking with a panicked expression. End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 8,
+      "duration_sec": 10,
+      "camera_angle": "Close-up",
+      "action": "คุณนภาถือกระดาษแผ่นหนึ่งขึ้นมาโชว์ เป็นลายมือบันทึกย่อและชื่อของธนากรที่มุมกระดาษ",
+      "dialogue": "ตอบไม่ได้สินะคะ! เพราะในนี้นอกจากรายงานปลอมของคุณแล้ว ยังมีลายมือร่างต้นฉบับของธนากรติดมาด้วย!",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, emerald green blazer, holding up a paper sheet with handwritten notes and signature, close-up --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and emerald green blazer from the reference image. Animate smooth 2D cartoon motion: character holds up and shakes the paper clearly. The character's simple black line mouth opens and closes naturally as if speaking with a stern expression. End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 9,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "ธนากรที่นั่งเงียบอยู่มุมห้องตกใจเล็กน้อย ส่วนชาญชัยหน้าซีดเผือดทำอะไรไม่ถูก",
+      "dialogue": "ผมรู้นะคะว่าใครทำงานหนัก และใครคอยเอาเปรียบคนอื่น... ความจริงก็คือความจริงวันยังค่ำค่ะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, emerald green blazer speaking firmly to shocked white shirt maroon suit stickman, medium shot --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and emerald green blazer from the reference image. Animate smooth 2D cartoon motion: character points finger firmly in a scolding gesture. The character's simple black line mouth opens and closes naturally as if speaking with a resolute expression. End with subtle camera motion (e.g., 'Subtle slow pan, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 10,
+      "duration_sec": 10,
+      "camera_angle": "Medium Shot",
+      "action": "คุณนภาหันมาส่งยิ้มและผายมือให้ธนากร พร้อมประกาศแต่งตั้งตำแหน่งใหม่ตรงหน้าทุกคน",
+      "dialogue": "ธนากรคะ... ตั้งแต่วันนี้เป็นต้นไป คุณคือหัวหน้าทีมคนใหม่ แทนที่คนไม่มีความซื่อสัตย์คนนี้!",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, emerald green blazer smiling and gesturing toward light blue shirt stickman, medium shot --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and emerald green blazer from the reference image. Animate smooth 2D cartoon motion: character smiles warmly and gestures welcomingly. The character's simple black line mouth opens and closes naturally as if speaking with a kind expression. End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 11,
+      "duration_sec": 10,
+      "camera_angle": "Close-up",
+      "action": "ธนากรยิ้มด้วยความตื้นตันใจ น้ำตาคลอเบ้าด้วยความโล่งอกและดีใจ",
+      "dialogue": "ขอบคุณครับท่านผู้จัดการ... ขอบคุณความอดทนและหยาดเหงื่อที่ไม่สูญเปล่า",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue shirt, dark blue tie, smiling with tears of joy in eyes, close-up --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and light blue shirt, dark blue tie from the reference image. Animate smooth 2D cartoon motion: character's head nods with a happy, tearful smile. The character's simple black line mouth opens and closes naturally as if speaking with a grateful expression. End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    },
+    {
+      "scene_number": 12,
+      "duration_sec": 10,
+      "camera_angle": "Wide Shot",
+      "action": "ฉากจบอบอุ่น เพื่อนร่วมงานคนอื่นๆ ปรบมือแสดงความยินดีกับธนากร ส่วนชาญชัยต้องเดินก้มหน้าเก็บของออกจากห้องไป",
+      "dialogue": "จำไว้นะครับ... ความดีอาจจะมาช้า แต่มาถึงแน่นอนครับ!",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue shirt stickman smiling surrounded by applauding colleagues, maroon suit stickman packing box walking away, wide shot --ar 9:16",
+      "meta_ai_video_prompt": "Keep the exact same 2D stickman character design, smooth round white head, and light blue shirt from the reference image. Animate smooth 2D cartoon motion: central character raises hands happily while colleagues applaud around him. The character's simple black line mouth opens and closes naturally as if speaking with a warm closing smile. End with subtle camera motion (e.g., 'Subtle slow zoom out, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+    }
+  ]
+}
