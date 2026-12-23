@@ -33,48 +33,50 @@ def generate_stickman_episode(theme: str = "ดราม่าสังคม/�
 
     system_instruction = (
         "คุณคือผู้กำกับและนักเขียนบทการ์ตูน Stickman 2D แนวดราม่า/สังคม มืออาชีพ "
-        "ที่เชี่ยวชาญการสร้างคอนเทนต์แนวตั้ง 9:16 ความยาว 2 นาที (12 ซีน) "
-        "เนื้อหาต้องปลอดภัยระดับ น 13+ ไม่มีคำหยาบ ไม่มีความรุนแรงทางกาย "
-        "ไม่พาดพิงบุคคลจริง แบรนด์จริง หรือหน่วยงานจริง ผ่านเกณฑ์สร้างรายได้ "
-        "Facebook, TikTok และ YouTube 100%"
+        "เชี่ยวชาญคอนเทนต์แนวตั้ง 9:16 ความยาว 2 นาที "
+        "กฎเหล็กด้านการกำกับภาพ: ห้ามมีตัวละคร 2 คนอยู่ในเฟรมเดียวกันเด็ดขาด! "
+        "ให้ใช้เทคนิค Shot/Reverse Shot (สลับมุมกล้องทีละคน) โดย 1 ซีนต้องมีตัวละครปรากฏแค่ 1 คนเท่านั้น "
+        "เนื้อหาต้องปลอดภัย ไม่มีคำหยาบ ไม่มีความรุนแรงทางกาย ไม่พาดพิงบุคคลจริงหรือแบรนด์จริง "
+        "ผ่านเกณฑ์สร้างรายได้ Facebook, TikTok และ YouTube 100%"
     )
 
     prompt = f"""
     สร้างบทการ์ตูน Stickman 2D ตอนใหม่ล่าสุด 1 ตอน ในธีม: "{theme}"
-    ความยาวรวมประมาณ 2 นาที แบ่งเป็น 12 ซีน (ซีนละ ~10 วินาที)
+    ความยาวรวมประมาณ 2 นาที แบ่งเป็น 15 ซีน (ซีนละ ~8 วินาที)
 
-    ข้อห้าม (ห้ามซ้ำกับของเดิมเด็ดขาด):
-    - ชื่อเรื่องที่เคยใช้ไปแล้ว: {past_titles}
-    - ชื่อตัวละครที่เคยใช้ไปแล้ว: {past_chars}
+    กฎเหล็กที่ต้องทำตามอย่างเคร่งครัด:
+    1. ทุกซีนต้องมีตัวละครปรากฏในภาพเพียง 1 คนเท่านั้น (Solo Shot) ห้ามมี 2 คนในซีนเดียวกัน
+    2. เวลาตัวละครคุยโต้ตอบกัน ให้แยกเป็นคนละซีน (เช่น ซีน 1 ตัวละคร A พูด -> ซีน 2 ตัดภาพไปที่ตัวละคร B ตอบกลับ)
+    3. ห้ามซ้ำกับของเดิม:
+       - ชื่อเรื่องที่เคยใช้: {past_titles}
+       - ชื่อตัวละครที่เคยใช้: {past_chars}
 
-    ให้ตอบกลับเป็น JSON Object ที่มีโครงสร้างดังนี้เท่านั้น:
+    ตอบกลับเป็น JSON Object ตามโครงสร้างนี้เท่านั้น:
     {{
       "title": "ชื่อตอนภาษาไทยที่น่าดึงดูด",
-      "moral": "ข้อคิดสั้นๆ คมๆ ปิดท้ายตอนที่คนอยากแชร์ต่อ",
+      "moral": "ข้อคิดสั้นๆ ปิดท้ายตอน",
       "characters": [
         {{
-          "name": "ชื่อตัวละคร (เช่น ต้น, ภัทร, หัวหน้าชัย)",
-          "role": "บทบาท (พระเอก / ตัวร้าย / ผู้ใหญ่ใจดี ฯลฯ)",
-          "personality": "บุคลิกนิสัย",
-          "outfit_and_look": "รายละเอียดเครื่องแต่งกาย สีเสื้อผ้า ทรงผม/สีผม หรือลักษณะเด่น (ภาษาไทย)",
-          "character_sheet_prompt": "English prompt for Character Reference Sheet (clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, specify exact outfit/colors/hair/accessories, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors, no shading --ar 16:9)"
+          "name": "ชื่อตัวละคร",
+          "role": "บทบาท",
+          "outfit_and_look": "ลักษณะและสีเสื้อผ้า (ภาษาไทย)",
+          "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
         }}
       ],
       "scenes": [
         {{
           "scene_number": 1,
-          "duration_sec": 10,
-          "camera_angle": "มุมกล้อง (เช่น Medium Shot, Close-up, Wide Shot)",
-          "action": "คำอธิบายท่าทางและแอ็กชันในฉาก (ภาษาไทย)",
-          "dialogue": "บทพูด/บทพากย์ภาษาไทย (~10 วินาที กระชับ อินง่าย)",
-          "ai_image_prompt": "English prompt for 9:16 still image AI. Must include style prefix 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', exact character clothing/hair colors matching characters list, camera angle, action, safe setting, ending with '--ar 9:16'",
-          "meta_ai_video_prompt": "English Image-to-Video prompt for Meta AI. Must start with 'Keep the exact same 2D stickman character design, smooth round white head, and [exact outfit/colors] from the reference image. Animate smooth 2D cartoon motion:' followed by 1-2 simple gestures, then 'The character's simple black line mouth opens and closes naturally as if speaking with a [emotion] expression.' End with subtle camera motion (e.g., 'Subtle slow zoom in, steady background, clean flat 2D animation style, no morphing, consistent character lines, vertical 9:16.')"
+          "character_in_scene": "ชื่อตัวละครที่อยู่ในซีนนี้ (ระบุแค่ 1 คนเท่านั้น)",
+          "camera_angle": "มุมกล้อง (เช่น Medium Close-up, Close-up, Medium Shot)",
+          "dialogue": "บทพูด/บทพากย์ภาษาไทยล้วนของตัวละครนี้ (~8 วินาที)",
+          "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', exact character appearance, camera angle, action, and setting. End with 'solo character, no other people --ar 9:16'. No Thai text.",
+          "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
         }}
       ]
     }}
     """
 
-    print("กำลังออกแบบตัวละคร เขียนบท และสร้าง Prompt ภาพนิ่ง + วิดีโอ Meta AI ครบ 12 ซีน...")
+    print("กำลังสร้างบทแบบสลับมุมกล้อง (1 ซีน = 1 ตัวละคร) ครบ 15 ซีน...")
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
         contents=prompt,
@@ -95,34 +97,42 @@ def generate_stickman_episode(theme: str = "ดราม่าสังคม/�
     })
     save_history(history)
 
-    # บันทึกไฟล์พร้อมใช้งาน (Markdown + JSON)
+    # สร้างโฟลเดอร์ย่อยประจำตอน
     date_str = datetime.now().strftime("%Y%m%d_%H%M")
-    md_path = os.path.join(OUTPUT_DIR, f"stickman_{date_str}.md")
-    json_path = os.path.join(OUTPUT_DIR, f"stickman_{date_str}.json")
+    ep_dir = os.path.join(OUTPUT_DIR, f"ep_{date_str}")
+    os.makedirs(ep_dir, exist_ok=True)
 
-    with open(json_path, "w", encoding="utf-8") as f:
+    # 1. เซฟไฟล์ JSON ต้นฉบับ
+    with open(os.path.join(ep_dir, "episode_data.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    with open(md_path, "w", encoding="utf-8") as f:
-        f.write(f"# ตอน: {data['title']}\n\n")
-        f.write(f"**ข้อคิดปิดท้าย:** {data['moral']}\n\n")
-        f.write("## 1. ข้อมูลตัวละคร & Character Sheet Prompts\n\n")
+    # 2. ไฟล์ตัวละคร (00_characters.txt)
+    with open(os.path.join(ep_dir, "00_characters.txt"), "w", encoding="utf-8") as f:
+        f.write(f"ตอน: {data['title']}\nข้อคิด: {data['moral']}\n" + "=" * 40 + "\n\n")
         for c in data["characters"]:
-            f.write(f"### {c['name']} ({c['role']})\n")
-            f.write(f"- **บุคลิก:** {c['personality']}\n")
-            f.write(f"- **ลักษณะ/เสื้อผ้า:** {c['outfit_and_look']}\n")
-            f.write(f"- **Character Sheet Prompt:** `{c['character_sheet_prompt']}`\n\n")
+            f.write(f"[{c['name']} - {c['role']}]\n")
+            f.write(f"ลักษณะ: {c['outfit_and_look']}\n")
+            f.write(f"Prompt:\n{c['character_sheet_prompt']}\n\n")
 
-        f.write("## 2. บทพูด ฉาก และ Prompt ภาพนิ่ง + วิดีโอ Meta AI (12 ซีน / ~2 นาที)\n\n")
+    # 3. ไฟล์บทพูดแยกซีน (01_dialogue.txt)
+    with open(os.path.join(ep_dir, "01_dialogue.txt"), "w", encoding="utf-8") as f:
         for s in data["scenes"]:
-            f.write(f"### ซีนที่ {s['scene_number']} ({s['duration_sec']} วินาที)\n")
-            f.write(f"- **มุมกล้อง:** {s['camera_angle']}\n")
-            f.write(f"- **แอ็กชัน:** {s['action']}\n")
-            f.write(f"- **บทพูด/พากย์:** {s['dialogue']}\n")
-            f.write(f"- **1. Prompt สร้างภาพนิ่ง (9:16):** `{s['ai_image_prompt']}`\n")
-            f.write(f"- **2. Prompt สั่ง Meta AI เคลื่อนไหว (ล็อกหน้า + ขยับปาก):** `{s['meta_ai_video_prompt']}`\n\n")
+            f.write(f"[ซีนที่ {s['scene_number']} | คนพูด: {s['character_in_scene']}]\n")
+            f.write(f"{s['dialogue']}\n\n")
 
-    print(f"เสร็จเรียบร้อย!\n- ไฟล์สำหรับอ่าน/ก๊อปปี้ Prompt: {md_path}\n- ไฟล์ JSON สำหรับส่งต่อบอท TTS/ตัดต่อ: {json_path}")
+    # 4. ไฟล์ Prompt ภาพนิ่งล้วนแยกซีน (02_image_prompts.txt)
+    with open(os.path.join(ep_dir, "02_image_prompts.txt"), "w", encoding="utf-8") as f:
+        for s in data["scenes"]:
+            f.write(f"=== SCENE {s['scene_number']} | แนบรูป: {s['character_in_scene']} ({s['camera_angle']}) ===\n")
+            f.write(f"{s['ai_image_prompt']}\n\n")
+
+    # 5. ไฟล์ Prompt วิดีโอ Meta AI ล้วนแยกซีน (03_video_prompts.txt)
+    with open(os.path.join(ep_dir, "03_video_prompts.txt"), "w", encoding="utf-8") as f:
+        for s in data["scenes"]:
+            f.write(f"=== SCENE {s['scene_number']} | ตัวละคร: {s['character_in_scene']} ===\n")
+            f.write(f"{s['meta_ai_video_prompt']}\n\n")
+
+    print(f"สร้างไฟล์เสร็จสมบูรณ์ (โหมด 1 ซีน = 1 ตัวละคร) ที่โฟลเดอร์: {ep_dir}")
 
 
 if __name__ == "__main__":
