@@ -1,0 +1,140 @@
+{
+  "title": "เสียงดนตรีจากห้องข้างๆ... กับความจริงที่เปลี่ยนใจคน",
+  "moral": "การให้เกียรติและเห็นใจเพื่อนมนุษย์ สร้างความอบอุ่นใจได้มากกว่าการใช้อารมณ์ตัดสิน",
+  "characters": [
+    {
+      "name": "เดชา",
+      "role": "มนุษย์ออฟฟิศจอมหงุดหงิดที่พักห้องข้างๆ",
+      "outfit_and_look": "เสื้อเชิ้ตสีน้ำเงินเข้ม กางเกงสแล็คสีเทา",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, dark blue long sleeve shirt, grey trousers, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    },
+    {
+      "name": "มีנה",
+      "role": "หญิงสาวนักดนตรีผู้ฝึกซ้อมไวโอลิน",
+      "outfit_and_look": "เสื้อเดรสสีเหลืองพาสเทล ผมยาว",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, pastel yellow dress, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "เสียงไวโอลินอะไรกันเนี่ย เล่นอยู่ได้ทุกวัน หนวกหูจริง ๆ คนจะพักผ่อนก็ไม่ได้พัก!",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt and grey trousers, standing inside a small apartment room with annoyed expression, holding his head with hands, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character shake his head with frustration and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 2,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ทนไม่ไหวแล้วนะ เดี๋ยวฉันต้องเดินไปเคาะประตูบอกให้หยุดเดี๋ยวนี้เลย!",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt and grey trousers, walking angrily towards an apartment door inside a hallway, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character walk forward with firm angry steps and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 3,
+      "character_in_scene": "มีนา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "(กำลังเล่นไวโอลินด้วยสีหน้าตั้งใจและมีความสุข)",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a woman wearing a pastel yellow dress, holding a violin and bow with a gentle smile, standing inside a bright room, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character move the violin bow smoothly up and down with gentle body sway. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 4,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Close-up",
+      "dialogue": "ก๊อก ๆ ๆ! คุณครับ ช่วยหยุดเล่นเสียงดังสักทีได้ไหม คนอื่นเขาจะนอน!",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt, raising his hand to knock on a wooden door with an angry expression, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character raise his hand to knock twice on the door and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 5,
+      "character_in_scene": "มีนา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "อ๊ะ ขอโทษด้วยนะคะ พอดีฉันกำลังซ้อมเพลงสำหรับงานการกุศลวันนี้น่ะค่ะ",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a woman wearing a pastel yellow dress, opening the door slightly with a surprised and apologetic expression, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character bow slightly in apology and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 6,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "งานการกุศลอะไรก็ช่างเถอะ มันรบกวนเวลาส่วนตัวของผมรู้ไหม?",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt and grey trousers, standing outside a doorway with arms crossed and stern expression, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character cross his arms tighter and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 7,
+      "character_in_scene": "มีนา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "คือว่า... เด็ก ๆ ที่มูลนิธิหูหนวก เขาอยากฟังเพลงนี้มาก ฉันเลยอยากเล่นให้ดีที่สุดค่ะ",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a woman wearing a pastel yellow dress, holding the violin gently with a sincere and warm expression, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character gesture softly with hands and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 8,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Close-up",
+      "dialogue": "(นิ่งอึ้งไปชั่วขณะ สีหน้าเปลี่ยนเป็นความรู้สึกผิด)",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt, lowering his arms with a shocked and contemplative expression, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character slowly drop his arms and blink wide in realization. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 9,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เอ่อ... เด็ก ๆ หูหนวกเหรอครับ แล้วพวกเขาจะฟังยังไงล่ะ?",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt and grey trousers, scratching his head with a confused and curious expression, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character scratch his head lightly and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 10,
+      "character_in_scene": "มีนา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "พวกเขาจะสัมผัสแรงสั่นสะเทือนจากเครื่องดนตรี และอ่านความรู้สึกผ่านทานทำนองค่ะ",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a woman wearing a pastel yellow dress, smiling warmly and holding the violin case, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character nod gently with a warm smile and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 11,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ผม... ไม่เคยรู้มาก่อนเลย ขอโทษด้วยนะที่โวยวายใส่เมื่อกี้",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt, bowing his head slightly with a sincere apologetic expression, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character bow slightly in genuine apology and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 12,
+      "character_in_scene": "มีนา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ไม่เป็นไรค่ะ ฉันเข้าใจดี ไว้ว่าง ๆ เชิญแวะไปร่วมงานด้วยกันนะคะ",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a woman wearing a pastel yellow dress, waving her hand gently with a friendly smile, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character wave softly and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 13,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ครับ! ถ้าไม่รังเกียจ... ผมขอช่วยสนับสนุนขนมไปเลี้ยงเด็ก ๆ ด้วยคนนะครับ",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt and grey trousers, smiling brightly with hands together in a friendly gesture, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character clasp hands together happily and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 14,
+      "character_in_scene": "มีนา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ยินดีมาก ๆ เลยค่ะ ขอบคุณน้ำใจของคุณมากนะคะ",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a woman wearing a pastel yellow dress, putting her hand on her chest with a touched and joyful smile, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character place hand on chest with a happy expression and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 15,
+      "character_in_scene": "เดชา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "(ยิ้มกว้างด้วยความสุขและโล่งใจ มองไปที่ห้องข้างๆ ด้วยความอบอุ่น)",
+      "ai_image_prompt": "A clean flat 2D cartoon stickman illustration of a man wearing a dark blue shirt and grey trousers, standing in the hallway with a warm, genuine smile and relaxed posture, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, vertical 9:16, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Make the stickman character smile warmly and nod contentedly. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    }
+  ]
+}

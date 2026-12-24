@@ -1,0 +1,14 @@
+ตอน: เสียงดนตรีจากห้องข้างๆ... กับความจริงที่เปลี่ยนใจคน
+ข้อคิด: การให้เกียรติและเห็นใจเพื่อนมนุษย์ สร้างความอบอุ่นใจได้มากกว่าการใช้อารมณ์ตัดสิน
+========================================
+
+[เดชา - มนุษย์ออฟฟิศจอมหงุดหงิดที่พักห้องข้างๆ]
+ลักษณะ: เสื้อเชิ้ตสีน้ำเงินเข้ม กางเกงสแล็คสีเทา
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, dark blue long sleeve shirt, grey trousers, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[มีנה - หญิงสาวนักดนตรีผู้ฝึกซ้อมไวโอลิน]
+ลักษณะ: เสื้อเดรสสีเหลืองพาสเทล ผมยาว
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, pastel yellow dress, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
