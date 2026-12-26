@@ -1,0 +1,146 @@
+{
+  "title": "เงาแห่งการซุบซิบนินทา... กับความจริงที่สะท้อนใจ",
+  "moral": "การพูดจาทำร้ายผู้อื่น สุดท้ายแล้วคำพูดเหล่านั้นจะย้อนกลับมาทำลายตัวเราเอง",
+  "characters": [
+    {
+      "name": "ภาคิน",
+      "role": "พนักงานออฟฟิศที่ชอบนินทาและใส่ร้ายป้ายสีเพื่อนร่วมงาน",
+      "outfit_and_look": "สติ๊กเกอร์แมนหัวกลมสีขาว หน้าตากวนๆ สวมเสื้อเชิ้ตแขนยาวสีเขียวเข้มและกางเกงสแล็คสีดำ",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, wearing dark green long sleeve shirt and black slack pants, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    },
+    {
+      "name": "อชิ",
+      "role": "เพื่อนร่วมงานผู้ใจเย็นและตั้งใจทำงานอย่างเงียบๆ",
+      "outfit_and_look": "สติ๊กเกอร์แมนหัวกลมสีขาว หน้าตาใจดี สวมเสื้อเชิ้ตแขนยาวสีฟ้าอ่อนและกางเกงสีเทา",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, wearing light blue long sleeve shirt and grey pants, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    },
+    {
+      "name": "บอสเตชิน",
+      "role": "ผู้จัดการแผนกผู้มีความยุติธรรมและสังเกตการณ์เงียบๆ",
+      "outfit_and_look": "สติ๊กเกอร์แมนหัวกลมสีขาว ใส่แว่นตา สวมสูทสีน้ำตาลเข้มผูกเนคไทสีแดง",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face with glasses, wearing dark brown suit and red tie, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "character_in_scene": "ภาคิน",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ดูไอ้อชิสินั่งทำงานทำเป็นคนดี หัวหน้าเห็นคงรักตายล่ะสิ แต่เบื้องหลังมันแอบอู้เก่งจะตายไป",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face with a gossiping expression, wearing dark green long sleeve shirt and black slack pants, standing in an office breakroom, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character leans forward slightly with a smirk and talks with mouth movement. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 2,
+      "character_in_scene": "อชิ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ผมแค่อยากรีบเคลียร์งานเอกสารให้เสร็จเรียบร้อยครับ จะได้ไม่เป็นภาระของคนอื่นในทีม",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face looking calm, wearing light blue long sleeve shirt and grey pants, sitting at an office desk with paperwork, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character gently nods and speaks politely with natural mouth movement. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 3,
+      "character_in_scene": "ภาคิน",
+      "camera_angle": "Close-up",
+      "dialogue": "ทำเป็นพูดดีไปเถอะ ระวังตัวไว้เถอะ เดี๋ยวหัวหน้าก็รู้ความจริงว่าแกมันพวกชอบสร้างภาพ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face looking judgmental, wearing dark green long sleeve shirt and black slack pants, close-up shot of upper body, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character crosses arms and talks with an annoyed expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 4,
+      "character_in_scene": "อชิ",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ผมทำงานด้วยความบริสุทธิ์ใจครับ ใครจะพูดอะไรก็ห้ามไม่ได้ ปล่อยให้ผลงานเป็นเครื่องพิสูจน์ดีกว่า",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face with a gentle smile, wearing light blue long sleeve shirt and grey pants, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character smiles warmly and speaks with natural mouth movement. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 5,
+      "character_in_scene": "บอสเตชิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ภาคิน... ฉันได้ยินเรื่องที่คุณพูดถึงอชิหมดแล้วนะ มาคุยกันที่ห้องทำงานหน่อยสิ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head with glasses, simple expressive black line face looking serious, wearing dark brown suit and red tie, standing in office hallway, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character points finger forward firmly while talking. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 6,
+      "character_in_scene": "ภาคิน",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "เอ่อ... หัวหน้าครับ คือผมแค่ล้อเล่นเองครับ ไม่ได้มีเจตนาอะไรไม่ดีเลยจริง ๆ นะครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face looking panicked and sweating, wearing dark green long sleeve shirt and black slack pants, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character waves hands nervously and speaks with a panicked look. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 7,
+      "character_in_scene": "บอสเตชิน",
+      "camera_angle": "Close-up",
+      "dialogue": "การใส่ร้ายป้ายสีเพื่อนร่วมงานไม่ใช่เรื่องล้อเล่น ผลงานทุกชิ้นมีบันทึกชัดเจน คุณต่างหากที่ทำงานผิดพลาดบ่อย",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head with glasses, simple expressive black line face looking stern, wearing dark brown suit and red tie, close-up shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character shakes head disapprovingly and speaks sternly. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 8,
+      "character_in_scene": "ภาคิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ผมขอโทษครับหัวหน้า ผมสำนึกผิดแล้วจริงๆ อย่าไล่ผมออกเลยนะครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face looking regretful, wearing dark green long sleeve shirt and black slack pants, medium shot with hands clasped, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character bows head slightly in apology with pleading expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 9,
+      "character_in_scene": "บอสเตชิน",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "บริษัทเราต้องการคนที่มีน้ำใจและซื่อสัตย์ การถูกพักงาน 1 เดือนน่าจะทำให้คุณคิดได้นะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head with glasses, simple expressive black line face looking neutral and fair, wearing dark brown suit and red tie, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character crosses arms calmly and delivers the verdict. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 10,
+      "character_in_scene": "ภาคิน",
+      "camera_angle": "Close-up",
+      "dialogue": "พักงานเหรอ... นี่ผมทำอะไรลงไปเนี่ย เพราะความอิจฉาแท้ๆ เลย",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face looking shocked and depressed, wearing dark green long sleeve shirt and black slack pants, close-up shot holding head in hands, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character drops head down in deep regret. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 11,
+      "character_in_scene": "อชิ",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "เอ่อ ภาคิน... ผมได้ยินเรื่องโทษพักงานแล้วนะ เสียใจด้วยจริงๆ มีอะไรให้ผมช่วยไหม",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face looking sympathetic, wearing light blue long sleeve shirt and grey pants, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character speaks with a caring expression and open hands. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 12,
+      "character_in_scene": "ภาคิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "อชิ... แกยังจะมาดีกับฉันอีกเหรอ ทั้งๆ ที่ฉันเคยนินทาและใส่ร้ายแกเนี่ยนะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face looking surprised and touched, wearing dark green long sleeve shirt and black slack pants, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character widens eyes in surprise and speaks with emotion. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 13,
+      "character_in_scene": "อชิ",
+      "camera_angle": "Close-up",
+      "dialogue": "ไม่เป็นไรหรอก เพื่อนร่วมงานกันพลาดกันได้ เมื่อสำนึกผิดแล้วเราก็เริ่มต้นใหม่ด้วยกันนะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face with a warm forgiving smile, wearing light blue long sleeve shirt and grey pants, close-up shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character smiles warmly and nods encouragingly. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 14,
+      "character_in_scene": "ภาคิน",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ขอบคุณมากนะอชิ ตั้งแต่นี้ไปฉันสัญญาว่าจะไม่นินทาใครอีกแล้ว จะตั้งใจทำงานให้ดีที่สุดเลย",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face looking touched and grateful, wearing dark green long sleeve shirt and black slack pants, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character places hand on chest with a relieved smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 15,
+      "character_in_scene": "อชิ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ดีมากเลยครับเพื่อน กลับมาลุยงานกันใหม่ในเวอร์ชันที่ดีกว่าเดิมนะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face with a cheerful smile, wearing light blue long sleeve shirt and grey pants, medium shot with a thumbs up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character gives a thumbs up gesture with a bright smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    }
+  ]
+}

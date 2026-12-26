@@ -1,0 +1,19 @@
+ตอน: เงาแห่งการซุบซิบนินทา... กับความจริงที่สะท้อนใจ
+ข้อคิด: การพูดจาทำร้ายผู้อื่น สุดท้ายแล้วคำพูดเหล่านั้นจะย้อนกลับมาทำลายตัวเราเอง
+========================================
+
+[ภาคิน - พนักงานออฟฟิศที่ชอบนินทาและใส่ร้ายป้ายสีเพื่อนร่วมงาน]
+ลักษณะ: สติ๊กเกอร์แมนหัวกลมสีขาว หน้าตากวนๆ สวมเสื้อเชิ้ตแขนยาวสีเขียวเข้มและกางเกงสแล็คสีดำ
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, wearing dark green long sleeve shirt and black slack pants, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[อชิ - เพื่อนร่วมงานผู้ใจเย็นและตั้งใจทำงานอย่างเงียบๆ]
+ลักษณะ: สติ๊กเกอร์แมนหัวกลมสีขาว หน้าตาใจดี สวมเสื้อเชิ้ตแขนยาวสีฟ้าอ่อนและกางเกงสีเทา
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, wearing light blue long sleeve shirt and grey pants, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[บอสเตชิน - ผู้จัดการแผนกผู้มีความยุติธรรมและสังเกตการณ์เงียบๆ]
+ลักษณะ: สติ๊กเกอร์แมนหัวกลมสีขาว ใส่แว่นตา สวมสูทสีน้ำตาลเข้มผูกเนคไทสีแดง
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face with glasses, wearing dark brown suit and red tie, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
