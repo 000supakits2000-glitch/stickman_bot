@@ -1,0 +1,140 @@
+{
+  "title": "เงาในสวนหลังบ้าน... กับดอกไม้ที่ผลิบาน",
+  "moral": "การกระทำด้วยความจริงใจและไม่ถือโทษโกรธ ย่อมสร้างความสุขให้ทั้งผู้ให้และผู้รับ",
+  "characters": [
+    {
+      "name": "ศราวุธ",
+      "role": "เพื่อนบ้านผู้รักความสงบและชอบปลูกต้นไม้",
+      "outfit_and_look": "สวมเสื้อเชิ้ตแขนสั้นสีฟ้าอ่อน กางเกงสแลคสีเทา หัวกลมสีขาวสะอาดตา",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, light blue short-sleeve shirt and grey slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    },
+    {
+      "name": "อนันต์",
+      "role": "เพื่อนบ้านจอมจุกจิกและชอบจับผิด",
+      "outfit_and_look": "สวมเสื้อโปโลสีแดงเข้ม กางเกงขายาวสีดำ สไตล์คนเคร่งเครียด",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, dark red polo shirt and black trousers, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "character_in_scene": "ศราวุธ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "วันนี้อากาศดีจัง เหมาะกับการรดน้ำต้นไม้ในสวนจริงๆ ความสุขเล็กๆ ที่เราสร้างได้เอง",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue short-sleeve shirt and grey slacks, stickman character watering plants in a small garden holding a green watering can, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character gently tilts the watering can to water plants with natural arm movement. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 2,
+      "character_in_scene": "อนันต์",
+      "camera_angle": "Close-up",
+      "dialogue": "นี่คุณศราวุธ! กิ่งไม้บ้านคุณมันล้ำรั้วบ้านผมมาอีกแล้วนะ สร้างความเดือดร้อนรำคาญจริงๆ เลย",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, dark red polo shirt and black trousers, stickman character pointing finger with an angry expression, close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character moves arm slightly while speaking with annoyed facial expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 3,
+      "character_in_scene": "ศราวุธ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "อ้า, สวัสดีครับคุณอนันต์ ต้องขอโทษด้วยนะครับ เดี๋ยวผมรีบจัดการตัดแต่งให้เดี๋ยวนี้เลยครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue short-sleeve shirt and grey slacks, stickman character smiling and bowing slightly in a polite gesture, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character nods politely with a friendly smile and subtle hand gestures. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 4,
+      "character_in_scene": "อนันต์",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ทำให้มันเร็วๆ หน่อยก็ดีนะ เบื่อจริงๆ พวกไม่ค่อยใส่ใจคนอื่นเนี่ย ทำตัวน่ารำคาญ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, dark red polo shirt and black trousers, stickman character crossing arms with a grumpy expression, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character taps foot slightly and crosses arms tighter with a frown. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 5,
+      "character_in_scene": "ศราวุธ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เรียบร้อยแล้วครับ นอกจากตัดแต่งกิ่งไม้แล้ว ผมเอาดอกไม้มงคลมาฝากกระถางหนึ่งด้วยนะครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue short-sleeve shirt and grey slacks, stickman character holding a potted flower gently, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character lifts the flower pot gently with a warm smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 6,
+      "character_in_scene": "อนันต์",
+      "camera_angle": "Close-up",
+      "dialogue": "เอาอะไรมาให้ฉันเนี่ย? ของรกบ้านหรือเปล่า? ไม่เห็นอยากได้เลยนะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, dark red polo shirt and black trousers, stickman character looking skeptically with raised eyebrows, close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character shakes head slightly with a dismissive facial expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 7,
+      "character_in_scene": "ศราวุธ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ลองรับไว้ดูครับ เผื่อจะช่วยให้บรรยากาศหน้าบ้านสดชื่นขึ้น ขอตัวไปทำงานบ้านก่อนนะครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue short-sleeve shirt and grey slacks, stickman character placing down a pot and waving goodbye politely, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character waves hand gently and turns away with a calm smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 8,
+      "character_in_scene": "อนันต์",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "เฮ้อ แปลกคนจริงๆ โดนว่าขนาดนั้นแล้วยังจะมายิ้มให้อีก จะมาไม้ไหนกันแน่นะเนี่ย",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, dark red polo shirt and black trousers, stickman character scratching head in confusion, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character scratches head thoughtfully with a puzzled expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 9,
+      "character_in_scene": "อนันต์",
+      "camera_angle": "Close-up",
+      "dialogue": "ไหนดูซิ... ดอกไม้มันสวยใช้ได้เหมือนกันแฮะ สีเหลืองสดใสดี ดูแล้วสบายตาดีจัง",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, dark red polo shirt and black trousers, stickman character looking down at blooming yellow flowers with a softened expression, close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character looks down admiringly with eyes softening into a slight smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 10,
+      "character_in_scene": "ศราวุธ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ช่วงนี้ฝนตกบ่อย ต้นไม้คงเติบโตได้ดีสินะ หวังว่าเพื่อนบ้านจะมีความสุขกับดอกไม้นะครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue short-sleeve shirt and grey slacks, stickman character looking out the window with a warm smile, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character gazes out thoughtfully with a gentle, contented smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 11,
+      "character_in_scene": "อนันต์",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "เอ๊ะ... ทำไมช่วงนี้เราหงุดหงิดน้อยลงนะ ตั้งแต่มีเจ้าดอกไม้นี้มาวางไว้ที่ระเบียงเนี่ย",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, dark red polo shirt and black trousers, stickman character touching chin thoughtfully next to a flower pot, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character gently touches chin and nods slowly in realization. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 12,
+      "character_in_scene": "อนันต์",
+      "camera_angle": "Close-up",
+      "dialogue": "เราอาจจะใจร้อนเกินไปหน่อยกับเขานะ ที่ผ่านมาเขาไม่เคยคิดร้ายกับเราเลยสักนิด",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, dark red polo shirt and black trousers, stickman character looking remorseful with a gentle expression, close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character blinks with a soft, regretful expression and slight head tilt. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 13,
+      "character_in_scene": "ศราวุธ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "อ้าว คุณอนันต์ มีอะไรหรือเปล่าครับ วันนี้ดูยิ้มแย้มแจ่มใสดีจังเลยนะครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue short-sleeve shirt and grey slacks, stickman character greeting someone with a wide friendly smile, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character waves hand happily with a bright welcoming smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 14,
+      "character_in_scene": "อนันต์",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "คุณศราวุธ... ผมต้องขอโทษเรื่องวันนั้นด้วยนะ ขอบคุณสำหรับดอกไม้มากๆ ครับ มันดีจริงๆ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, dark red polo shirt and black trousers, stickman character bowing slightly in a sincere apology, medium close-up, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character bows head respectfully with a sincere and warm expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 15,
+      "character_in_scene": "ศราวุธ",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ไม่เป็นไรเลยครับเพื่อนบ้านกัน มีอะไรก็ช่วยเหลือกัน รอยยิ้มของคุณนี่แหละดีที่สุดแล้วครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, light blue short-sleeve shirt and grey slacks, stickman character giving a thumbs up with a heartwarming smile, medium shot, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face and outfit completely unchanged. Character gives a warm thumbs up gesture with a radiant smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    }
+  ]
+}

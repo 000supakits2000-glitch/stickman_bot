@@ -1,0 +1,14 @@
+ตอน: เงาในสวนหลังบ้าน... กับดอกไม้ที่ผลิบาน
+ข้อคิด: การกระทำด้วยความจริงใจและไม่ถือโทษโกรธ ย่อมสร้างความสุขให้ทั้งผู้ให้และผู้รับ
+========================================
+
+[ศราวุธ - เพื่อนบ้านผู้รักความสงบและชอบปลูกต้นไม้]
+ลักษณะ: สวมเสื้อเชิ้ตแขนสั้นสีฟ้าอ่อน กางเกงสแลคสีเทา หัวกลมสีขาวสะอาดตา
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, light blue short-sleeve shirt and grey slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[อนันต์ - เพื่อนบ้านจอมจุกจิกและชอบจับผิด]
+ลักษณะ: สวมเสื้อโปโลสีแดงเข้ม กางเกงขายาวสีดำ สไตล์คนเคร่งเครียด
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, dark red polo shirt and black trousers, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
