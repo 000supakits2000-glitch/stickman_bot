@@ -1,0 +1,45 @@
+=== SCENE 1 | แนบรูป: คาร์ล (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt and dark grey slacks sitting at an office desk smiling slyly, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 2 | แนบรูป: ดิน (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt and dark brown slacks standing at office desk looking tired at stack of papers, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 3 | แนบรูป: คาร์ล (Close-up) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt waving goodbye happily, camera angle Close-up, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 4 | แนบรูป: ดิน (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt smiling kindly while organizing papers at desk, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 5 | แนบรูป: คาร์ล (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt laughing mockingly in a living room holding a phone, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 6 | แนบรูป: ดิน (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt looking relieved at a neat stack of documents at night, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 7 | แนบรูป: คาร์ล (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt walking casually holding a bubble tea cup, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 8 | แนบรูป: ดิน (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt holding a professional folder ready in office hallway, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 9 | แนบรูป: คาร์ล (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt snatching a folder with a greedy grin, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 10 | แนบรูป: ดิน (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt nodding supportively with a warm smile, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 11 | แนบรูป: คาร์ล (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt sweating nervously holding a file in an office meeting room, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 12 | แนบรูป: คาร์ล (Close-up) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt looking panicked with wide eyes and sweat drops, camera angle Close-up, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 13 | แนบรูป: ดิน (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt walking quickly with a helpful expression towards a meeting room door, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 14 | แนบรูป: คาร์ล (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt looking genuinely apologetic and humble in the office, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+
+=== SCENE 15 | แนบรูป: ดิน (Medium Shot) ===
+Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt smiling warmly with a friendly handshake gesture, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.
+

@@ -1,0 +1,140 @@
+{
+  "title": "เงาแห่งการเอาเปรียบ... กับรอยยิ้มที่แท้จริง",
+  "moral": "การเอาเปรียบผู้อื่นอาจทำให้เราได้ประโยชน์ในระยะสั้น แต่ความเห็นอกเห็นใจกันต่างหากที่จะสร้างความสุขที่ยั่งยืน",
+  "characters": [
+    {
+      "name": "ค า ร์ ล",
+      "role": "เพื่อนร่วมงานที่ชอบเอาเปรียบคนอื่น",
+      "outfit_and_look": "สติกเกอร์สีขาว หัวกลม ตัวผอม สวมเสื้อเชิ้ตสีเหลืองมัสตาร์ด กางเกงสแล็คสีเทาเข้ม",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit yellow shirt and dark grey slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    },
+    {
+      "name": "ดิ น",
+      "role": "เพื่อนร่วมงานผู้มีน้ำใจและขยันขันแข็ง",
+      "outfit_and_look": "สติกเกอร์สีขาว หัวกลม ตัวผอม สวมเสื้อเชิ้ตสีฟ้าอ่อน กางเกงสแล็คสีน้ำตาลเข้ม",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit light blue shirt and dark brown slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "character_in_scene": "คาร์ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "งานกองโตขนาดนี้ ให้ดินทำแทนไปให้หมดนั่นแหละ ฉันจะได้มีเวลาไปนั่งเล่นเกมสบายใจเฉิบ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt and dark grey slacks sitting at an office desk smiling slyly, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 2,
+      "character_in_scene": "ดิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เอกสารชุดนี้ต้องรีบส่งให้ฝ่ายบัญชีพรุ่งนี้เช้าแล้วนะ ผมคงต้องอยู่เคลียร์ต่อให้เสร็จ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt and dark brown slacks standing at office desk looking tired at stack of papers, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 3,
+      "character_in_scene": "คาร์ล",
+      "camera_angle": "Close-up",
+      "dialogue": "ฝากด้วยนะดิน นายเป็นคนเก่งและใจดีอยู่แล้ว ฉันขอตัวกลับบ้านไปนอนก่อนล่ะ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt waving goodbye happily, camera angle Close-up, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 4,
+      "character_in_scene": "ดิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ไม่เป็นไรครับ ช่วยกันทำงานในบริษัทเดียวกัน ทำเสร็จจะได้สบายใจกันทุกฝ่าย",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt smiling kindly while organizing papers at desk, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 5,
+      "character_in_scene": "คาร์ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ฮ่าๆ โง่จริงๆ ทำงานฟรีให้เราแถมยังยิ้มได้อีก เดี๋ยวพรุ่งนี้ค่อยหาเรื่องโยนงานให้อีกดีกว่า",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt laughing mockingly in a living room holding a phone, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 6,
+      "character_in_scene": "ดิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เรียบร้อยแล้ว งานเสร็จทันเวลาพอดี หวังว่าข้อมูลพวกนี้จะมีประโยชน์กับโปรเจกต์นะ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt looking relieved at a neat stack of documents at night, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 7,
+      "character_in_scene": "คาร์ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เช้าวันใหม่แล้ว ไปตอกบัตรแล้วหาชาไข่มุกกินดีกว่า งานเหรอ? ปล่อยให้ดินจัดการไปเถอะ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt walking casually holding a bubble tea cup, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 8,
+      "character_in_scene": "ดิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เอกสารพร้อมส่งเสนอผู้บริหารแล้วครับ ตั้งใจทำเต็มที่เลย หวังว่าจะออกมาดีนะ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt holding a professional folder ready in office hallway, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 9,
+      "character_in_scene": "คาร์ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เดี๋ยวฉันเอางานของดินไปยื่นเสนอหน้าผู้บริหารเอง จะได้หน้าคนเดียวแบบเนียนๆ ฮ่าๆ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt snatching a folder with a greedy grin, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 10,
+      "character_in_scene": "ดิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ถ้าคาร์ลอยากเอาไปเสนอเองแล้วช่วยตรวจทานอีกรอบ ผมก็ยินดีครับ ขอให้งานผ่านไปด้วยดีนะ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt nodding supportively with a warm smile, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 11,
+      "character_in_scene": "คาร์ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เอ่อ... ท่านครับ รายงานฉบับนี้... คือผมเป็นคนรวบรวมและวิเคราะห์ข้อมูลทั้งหมดด้วยตัวเองเลยครับ!",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt sweating nervously holding a file in an office meeting room, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 12,
+      "character_in_scene": "คาร์ล",
+      "camera_angle": "Close-up",
+      "dialogue": "อ๊ะ! ทำไมผู้บริหารถึงถามเจาะลึกเรื่องตารางคำนวณอันนั้นล่ะ ผมไม่ได้ทำเอง ตอบไม่ได้!",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt looking panicked with wide eyes and sweat drops, camera angle Close-up, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 13,
+      "character_in_scene": "ดิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ได้ยินเสียงเรียกเข้าห้องประชุม รีบเข้าไปช่วยอธิบายข้อมูลเพิ่มให้ดีกว่า เดี๋ยวคาร์ลจะลำบาก",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt walking quickly with a helpful expression towards a meeting room door, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 14,
+      "character_in_scene": "คาร์ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ขอบคุณนะดินที่ช่วยชีวิตฉันไว้... ฉันสำนึกผิดแล้ว ต่อไปนี้จะไม่เอาเปรียบใครอีกแล้วล่ะ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Karl in yellow shirt looking genuinely apologetic and humble in the office, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    },
+    {
+      "scene_number": 15,
+      "character_in_scene": "ดิน",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ไม่เป็นไรครับเราเพื่อนร่วมงานกัน มาช่วยกันทำงานอย่างจริงใจตั้งแต่วันนี้เถอะนะ",
+      "ai_image_prompt": "Pure English prompt ONLY for a 9:16 still image. MUST feature ONLY ONE character alone in the frame (solo shot, no other people in background). Include style 'clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors', stickman character Din in light blue shirt smiling warmly with a friendly handshake gesture, camera angle Medium Shot, solo character, no other people --ar 9:16. No Thai text.",
+      "meta_ai_video_prompt": "Pure English prompt ONLY for Meta AI Image-to-Video. Start with 'Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged.' Describe 1-2 simple gestures and natural mouth movement for speaking. End with 'Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16.' No brackets, no e.g., no Thai text."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+ตอน: เงาแห่งการเอาเปรียบ... กับรอยยิ้มที่แท้จริง
+ข้อคิด: การเอาเปรียบผู้อื่นอาจทำให้เราได้ประโยชน์ในระยะสั้น แต่ความเห็นอกเห็นใจกันต่างหากที่จะสร้างความสุขที่ยั่งยืน
+========================================
+
+[ค า ร์ ล - เพื่อนร่วมงานที่ชอบเอาเปรียบคนอื่น]
+ลักษณะ: สติกเกอร์สีขาว หัวกลม ตัวผอม สวมเสื้อเชิ้ตสีเหลืองมัสตาร์ด กางเกงสแล็คสีเทาเข้ม
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit yellow shirt and dark grey slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[ดิ น - เพื่อนร่วมงานผู้มีน้ำใจและขยันขันแข็ง]
+ลักษณะ: สติกเกอร์สีขาว หัวกลม ตัวผอม สวมเสื้อเชิ้ตสีฟ้าอ่อน กางเกงสแล็คสีน้ำตาลเข้ม
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit light blue shirt and dark brown slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
