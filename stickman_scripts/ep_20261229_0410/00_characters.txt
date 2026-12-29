@@ -1,0 +1,14 @@
+ตอน: เสียงสะท้อนจากโต๊ะข้างๆ... กับความจริงที่เปลี่ยนใจคน
+ข้อคิด: การให้เกียรติผู้อื่นในยามลับหลัง คือกระจกสะท้อนคุณค่าแท้จริงในตัวเรา
+========================================
+
+[ทินกร - พนักงานออฟฟิศผู้ชอบนินทา]
+ลักษณะ: สวมเสื้อเชิ้ตแขนยาวสีฟ้าอ่อนและกางเกงสแล็คสีเทา
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, light blue long sleeve shirt and grey slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[ภคิน - เพื่อนร่วมงานรุ่นพี่ผู้ใจเย็น]
+ลักษณะ: สวมเสื้อเชิ้ตสีขาวพับแขนและกางเกงสแล็คสีดำ
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, white rolled-up sleeve shirt and black slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
