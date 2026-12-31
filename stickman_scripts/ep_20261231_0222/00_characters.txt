@@ -1,0 +1,19 @@
+ตอน: เงาแห่งการชิงดีชิงเด่น... กับรอยยิ้มที่เข้าใจ
+ข้อคิด: การแข่งกับผู้อื่นไม่มีวันชนะใจตนเองเท่ากับการทำหน้าที่ให้ดีที่สุดด้วยความซื่อสัตย์
+========================================
+
+[วิน - พนักงานออฟฟิศไฟแรงที่มักใช้วิธีลัด]
+ลักษณะ: สติกแมนหัวกลมสีขาว สวมเสื้อเชิ้ตแขนยาวสีฟ้าพับแขน และกางเกงสแล็คสีดำ
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit light blue long sleeve shirt folded sleeves and black slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[ดนัย - พนักงานรุ่นพี่ผู้เรียบง่ายและตั้งใจทำงาน]
+ลักษณะ: สติกแมนหัวกลมสีขาว สวมเสื้อเชิ้ตสีขาวทับด้วยสเวตเตอร์สีเทา และกางเกงสแล็คสีน้ำตาลเข้ม
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit white shirt with grey sweater and dark brown slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[คุณอารยา - หัวหน้าแผนกผู้ยุติธรรมและมองการณ์ไกล]
+ลักษณะ: สติกแมนหัวกลมสีขาว สวมสูทสตรีสีเข้มทรงทางการ และมีโบว์ติดที่ปกเสื้อ
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit dark formal women suit with bow tie, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
