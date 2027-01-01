@@ -1,0 +1,14 @@
+ตอน: เสียงสะท้อนจากระเบียงห้อง... กับความจริงที่เปลี่ยนใจคน
+ข้อคิด: การให้เกียรติผู้อื่นในยามที่เขาลำบาก คือสะพานสร้างมิตรภาพที่แท้จริงและยั่งยืนที่สุด
+========================================
+
+[ค า ร์ ล - เพื่อนบ้านผู้ชอบบ่นและตัดสินคนอื่นจากเปลือกนอก]
+ลักษณะ: สวมเสื้อเชิ้ตสีฟ้าหม่นและกางเกงสแล็คสีเทาเข้ม
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[ภูผา - เพื่อนบ้านใหม่ผู้เงียบขรึมและมีน้ำใจ]
+ลักษณะ: สวมเสื้อยืดคอกลมสีเขียวมะกอกและกางเกงขายาวสีดำ
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+

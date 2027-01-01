@@ -1,0 +1,140 @@
+{
+  "title": "เสียงสะท้อนจากระเบียงห้อง... กับความจริงที่เปลี่ยนใจคน",
+  "moral": "การให้เกียรติผู้อื่นในยามที่เขาลำบาก คือสะพานสร้างมิตรภาพที่แท้จริงและยั่งยืนที่สุด",
+  "characters": [
+    {
+      "name": "ค า ร์ ล",
+      "role": "เพื่อนบ้านผู้ชอบบ่นและตัดสินคนอื่นจากเปลือกนอก",
+      "outfit_and_look": "สวมเสื้อเชิ้ตสีฟ้าหม่นและกางเกงสแล็คสีเทาเข้ม",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    },
+    {
+      "name": "ภูผา",
+      "role": "เพื่อนบ้านใหม่ผู้เงียบขรึมและมีน้ำใจ",
+      "outfit_and_look": "สวมเสื้อยืดคอกลมสีเขียวมะกอกและกางเกงขายาวสีดำ",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, exact outfit and colors, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เฮ้อ เสียงอะไรดังหนวกหูจริงเชียว คนเพิ่งย้ายมาใหม่ทำไมไม่รู้จักเกรงใจคนอื่นบ้างเลยนะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing a dull blue shirt and dark gray slacks standing on a balcony, frowning angrily. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character crosses arms and taps foot with annoyed expression and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 2,
+      "character_in_scene": "ภูผา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ขอโทษด้วยนะครับคุณพี่ พอดีผมกำลังซ่อมชั้นวางของให้คุณแม่ใช้น่ะครับ ใกล้เสร็จแล้วครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing an olive green t-shirt and black pants holding a small wooden shelf, smiling apologetically on a balcony. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character bows slightly with apologetic smile and mouth moving for speech. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 3,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ซ่อมของอะไรกันเสียงดังรบกวนเวลาพักผ่อนคนอื่น แบบนี้มันเห็นแก่ตัวชัดๆ!",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing a dull blue shirt and dark gray slacks pointing forward with an angry expression. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character points finger forward angrily with mouth moving rapidly. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 4,
+      "character_in_scene": "ภูผา",
+      "camera_angle": "Close-up",
+      "dialogue": "ครับ ผมเข้าใจความรู้สึกครับ เดี๋ยวผมจะรีบทำให้เสร็จเร็วที่สุดเลยครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing an olive green t-shirt nodding gently with a polite smile. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character nods head understandingly with mouth moving for speech. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 5,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ให้มันจริงเถอะ คนสมัยนี้ไม่ค่อยเกรงใจใครกันเลยจริงๆ น่าเบื่อชะมัด",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing a dull blue shirt and dark gray slacks turning away with a disgusted facial expression. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character shakes head in disbelief and turns away with mouth moving. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 6,
+      "character_in_scene": "ภูผา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เสร็จแล้วครับ... หวังว่าคุณแม่จะชอบนะ วางตรงนี้ปลอดภัยดีแน่นอน",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing an olive green t-shirt and black pants smiling while carefully placing a finished wooden shelf on the floor. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character gently sets down the shelf and smiles proudly. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 7,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "โอ้ย! แย่แล้ว กุญแจห้องหล่นลงไปค้างอยู่ตรงซอกระเบียงชั้นล่าง ทำไงดีเนี่ย",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing a dull blue shirt and dark gray slacks panicking and looking down over the balcony railing. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character widens eyes and clutches head in panic with mouth moving for speech. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 8,
+      "character_in_scene": "ภูผา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "มีอะไรให้ผมช่วยไหมครับคุณพี่ ดูท่าทางเดือดร้อนนะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing an olive green t-shirt and black pants leaning over his balcony looking concerned toward the side. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character tilts head with a helpful expression and mouth moving to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 9,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Close-up",
+      "dialogue": "เอ่อ... กุญแจห้องฉันหล่นลงไปตรงซอกตึก หยิบไม่ถึง ทำไงดีล่ะทีนี้",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing a dull blue shirt looking embarrassed and nervous while speaking. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character scratches head nervously with embarrassed facial expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 10,
+      "character_in_scene": "ภูผา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "รอแป๊บเดียวนะครับ เดี๋ยวผมเอาไม้ยาวกับเทปกาวมาช่วยเกี่ยวขึ้นมาให้ครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing an olive green t-shirt smiling warmly and holding a long stick with tape. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character raises the stick with a friendly smile and nods. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 11,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "จะดีเหรอ... เมื่อกี้ฉันเพิ่งจะต่อว่านายไปแท้ๆ นายน่าจะโกรธฉันด้วยซ้ำนะ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing a dull blue shirt looking regretful and surprised. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character blinks with a guilty expression and lowered head. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 12,
+      "character_in_scene": "ภูผา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ไม่เป็นไรหครับ เพื่อนบ้านกัน ยามเดือดร้อนก็ต้องช่วยกันอยู่แล้วครับ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing an olive green t-shirt giving a reassuring smile. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character smiles warmly and waves hand reassuringly. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 13,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ได้กุญแจคืนแล้ว... ขอบใจนายมากนะภูผา ฉันขอโทษสำหรับเรื่องเมื่อกี้ด้วยจริงๆ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing a dull blue shirt holding keys and bowing head sincerely in gratitude. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character bows sincerely holding the keys with a grateful smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 14,
+      "character_in_scene": "ภูผา",
+      "camera_angle": "Medium Close-up",
+      "dialogue": "ยินดีครับ มีอะไรให้ช่วยบอกได้เสมอนะครับพี่",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing an olive green t-shirt smiling brightly and giving a thumbs up. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character gives a friendly thumbs up with a cheerful smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 15,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "พรุ่งนี้ผมทำขนมไว้ เดี๋ยวเอามาฝากนะ ขอบคุณน้ำใจของนายจริงๆ",
+      "ai_image_prompt": "clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors. A stickman character wearing a dull blue shirt smiling warmly with a relaxed and happy posture on his balcony. solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character smiles warmly, nods happily, and waves goodbye. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    }
+  ]
+}
