@@ -1,0 +1,14 @@
+ตอน: เงาแห่งการเหยียดหยาม... กับรอยยิ้มที่เข้าใจ
+ข้อคิด: การให้เกียรติผู้อื่น คือคุณค่าที่แท้จริงของความเป็นมนุษย์ และความดีมักให้ผลลัพธ์ที่ดีเสมอ
+========================================
+
+[ค า ร์ ล - พนักงานใหม่ผู้สุภาพ]
+ลักษณะ: สวมเสื้อเชิ้ตแขนยาวสีฟ้าอ่อนและกางเกงสแล็คสีเทา
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, light blue long sleeve shirt and grey slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+
+[เมธา - พนักงานรุ่นพี่ผู้ชอบดูถูกคนอื่น]
+ลักษณะ: สวมสูทสีดำทับเสื้อเชิ้ตสีขาวและเนคไทสีแดง
+Prompt:
+Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, black suit over white shirt and red tie, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9
+

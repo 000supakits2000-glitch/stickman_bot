@@ -1,0 +1,140 @@
+{
+  "title": "เงาแห่งการเหยียดหยาม... กับรอยยิ้มที่เข้าใจ",
+  "moral": "การให้เกียรติผู้อื่น คือคุณค่าที่แท้จริงของความเป็นมนุษย์ และความดีมักให้ผลลัพธ์ที่ดีเสมอ",
+  "characters": [
+    {
+      "name": "ค า ร์ ล",
+      "role": "พนักงานใหม่ผู้สุภาพ",
+      "outfit_and_look": "สวมเสื้อเชิ้ตแขนยาวสีฟ้าอ่อนและกางเกงสแล็คสีเทา",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, light blue long sleeve shirt and grey slacks, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    },
+    {
+      "name": "เมธา",
+      "role": "พนักงานรุ่นพี่ผู้ชอบดูถูกคนอื่น",
+      "outfit_and_look": "สวมสูทสีดำทับเสื้อเชิ้ตสีขาวและเนคไทสีแดง",
+      "character_sheet_prompt": "Pure English prompt for Character Sheet: clean flat 2D cartoon stickman illustration, smooth round white head, simple expressive black line face, black suit over white shirt and red tie, 4 poses in a row, solid light grey background, thin dark outlines, muted flat colors --ar 16:9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "character_in_scene": "เมธา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "นี่นายพนักงานใหม่ เอกสารกองนี้จัดให้มันเรียบร้อย อย่าให้พลาดเหมือนงานก่อนล่ะ",
+      "ai_image_prompt": "A single male stickman wearing a black suit, white shirt, and red tie standing in an office, pointing sternly at a desk with documents, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character points his hand forward and moves his head slightly to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 2,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "รับทราบครับพี่เมธา ผมจะตรวจสอบให้อย่างละเอียดทุกหน้าเลยครับ",
+      "ai_image_prompt": "A single male stickman wearing a light blue shirt and grey slacks standing in an office, smiling politely and holding a stack of papers, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character nods his head gently and gestures with the papers while speaking. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 3,
+      "character_in_scene": "เมธา",
+      "camera_angle": "Close-up",
+      "dialogue": "ทำให้ได้จริงเถอะ คนจบมาจากสถาบันเล็กๆ อย่างนาย จะทำงานใหญ่ไหวไหมเนี่ย",
+      "ai_image_prompt": "Close-up of a single male stickman wearing a black suit, crossing his arms with a sarcastic smirk, office background blurred, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character tilts his head back slightly with a proud expression and moves mouth to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 4,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Close-up",
+      "dialogue": "ผมจะตั้งใจทำงานให้เต็มที่ครับ ผลงานจะเป็นเครื่องพิสูจน์เอง",
+      "ai_image_prompt": "Close-up of a single male stickman wearing a light blue shirt, looking determined and speaking calmly, office background blurred, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character blinks naturally and moves mouth to speak with a calm expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 5,
+      "character_in_scene": "เมธา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "พูดดีนี่ งั้นเย็นนี้เอาแฟ้มโปรเจกต์ใหญ่ไปสรุปให้ฉันดูด้วย ห้ามพลาดเด็ดขาด",
+      "ai_image_prompt": "A single male stickman wearing a black suit pointing his finger forward with an arrogant smile, standing in the office, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character taps his finger and moves mouth to speak. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 6,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ได้เลยครับพี่ ผมเตรียมข้อมูลเสร็จเรียบร้อยหมดแล้วครับ",
+      "ai_image_prompt": "A single male stickman wearing a light blue shirt holding a neatly organized folder with a confident smile, office setting, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character raises the folder slightly and smiles warmly while speaking. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 7,
+      "character_in_scene": "เมธา",
+      "camera_angle": "Close-up",
+      "dialogue": "หึ มั่นใจเกินไปหรือเปล่า ระวังจะหน้าแตกไม่รู้ตัวนะ",
+      "ai_image_prompt": "Close-up of a single male stickman wearing a black suit, laughing mockingly with hand near mouth, office background, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character moves hand slightly and laughs with mouth movement. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 8,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เชิญตรวจสอบข้อมูลในแฟ้มนี้ได้เลยครับ ทุกตัวเลขถูกต้องและมีทางแก้ปัญหาให้ด้วยครับ",
+      "ai_image_prompt": "A single male stickman wearing a light blue shirt presenting an open folder on a desk, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character points gently at the folder pages while speaking. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 9,
+      "character_in_scene": "เมธา",
+      "camera_angle": "Close-up",
+      "dialogue": "ไหนเอามาดูซิ... เอ๊ะ! ทำไมข้อมูลมันสมบูรณ์แบบขนาดนี้ ไม่มีจุดผิดเลยสักนิด",
+      "ai_image_prompt": "Close-up of a single male stickman wearing a black suit, looking at papers with wide shocked eyes and open mouth, office background, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character's eyes widen further in disbelief as he speaks. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 10,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ผมใช้เวลาศึกษาข้อมูลเชิงลึกทั้งหมดครับ หวังว่าจะช่วยแบ่งเบาภาระของพี่ได้",
+      "ai_image_prompt": "A single male stickman wearing a light blue shirt standing calmly with hands folded neatly, office background, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character nods softly and speaks with a calm expression. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 11,
+      "character_in_scene": "เมธา",
+      "camera_angle": "Close-up",
+      "dialogue": "นี่นาย... ทำงานได้ดีกว่าที่ฉันคิดไว้อีกนะเนี่ย ฉันต้องขอโทษที่เคยดูถูกนายไป",
+      "ai_image_prompt": "Close-up of a single male stickman wearing a black suit, looking embarrassed with a slight blush mark on face, office background, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character scratches the back of his head nervously while speaking. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 12,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ไม่เป็นไรเลยครับพี่ พวกเราทำงานทีมเดียวกัน มีอะไรก็ช่วยเหลือกันครับ",
+      "ai_image_prompt": "A single male stickman wearing a light blue shirt smiling warmly and extending a hand for a handshake, office background, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character reaches his hand forward with a friendly smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 13,
+      "character_in_scene": "เมธา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "ขอบใจมากนะคาร์ล ตั้งแต่วันนี้ไป เรามาช่วยกันพัฒนาบริษัทให้ดีขึ้นไปด้วยกันเถอะ",
+      "ai_image_prompt": "A single male stickman wearing a black suit smiling genuinely and shaking hands with an invisible person, office background, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character shakes his hand up and down with a warm smile. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 14,
+      "character_in_scene": "ค า ร์ ล",
+      "camera_angle": "Close-up",
+      "dialogue": "ยินดีเลยครับพี่ ผมพร้อมลุยงานเต็มที่ครับ",
+      "ai_image_prompt": "Close-up of a single male stickman wearing a light blue shirt, smiling brightly and giving a thumbs up, office background, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character gives a clear thumbs up gesture and speaks happily. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    },
+    {
+      "scene_number": 15,
+      "character_in_scene": "เมธา",
+      "camera_angle": "Medium Shot",
+      "dialogue": "เยี่ยมมาก งั้นเราไปกินกาแฟฉลองงานสำเร็จกันเถอะ เลี้ยงเอง!",
+      "ai_image_prompt": "A single male stickman wearing a black suit smiling cheerfully and holding a coffee cup high, office background, clean flat 2D cartoon stickman illustration, thin dark outlines, smooth round white head, simple expressive black line face, muted flat colors, solo character, no other people --ar 9:16",
+      "meta_ai_video_prompt": "Animate this exact image in smooth 2D cartoon style. Keep the single character face, hair, and outfit completely unchanged. Character raises his coffee cup in celebration and smiles widely. Subtle slow zoom in, steady background, no morphing, no new characters, vertical 9:16."
+    }
+  ]
+}
